@@ -1,0 +1,204 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,700;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#c59f59",
+            "background-light": "#f8f7f6",
+            "background-dark": "#0a0a0a",
+            "accent-gold": "#c5a059",
+          },
+          fontFamily: {
+            "display": ["Playfair Display", "serif"],
+            "body": ["Newsreader", "serif"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>.film-grain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0.05;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCAagf1GqXYHyJyPzzfNZqofPZKzoIsR8IQB8wwE7oBQsEq3oC-lCAGMRrI8_JlB064EnelVI5Z51l4h_zgV91le1o9iK4PgGRxKAx7hnY3FwaiPkl00Nog_IogZUMuKGIAPQw7BJm3K5thZAltbupVGHVBnt1MYH53e8kCYd7Py_17VyNnY7N-QFx3_nL29qGO1ogxe6y3ifVYUJSlhLzy7v3AJPQOWy-4iMMMqfzJZ3TmIvMYVS4IEDyscsfXF69iawjyIqCnzD4o)
+    }
+.vignette {
+    box-shadow: inset 0 0 150px rgba(0, 0, 0, 0.9)
+    }</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-body selection:bg-primary/30 selection:text-primary">
+<div class="film-grain"></div>
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="fixed top-0 z-40 w-full border-b border-white/10 bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-12">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-gold text-3xl">movie_filter</span>
+<h2 class="font-display text-xl font-bold tracking-tight text-slate-100 uppercase">Cine Evolution</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-slate-300 hover:text-accent-gold transition-colors text-sm font-medium uppercase tracking-widest" href="#historia">Historia</a>
+<a class="text-slate-300 hover:text-accent-gold transition-colors text-sm font-medium uppercase tracking-widest" href="#reflexiones">Reflexiones</a>
+<a class="text-slate-300 hover:text-accent-gold transition-colors text-sm font-medium uppercase tracking-widest" href="#hitos">Hitos</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="hidden sm:flex border border-accent-gold/50 hover:bg-accent-gold hover:text-background-dark transition-all px-6 py-2 rounded-full text-accent-gold text-xs font-bold uppercase tracking-widest">
+            GitHub
+          </button>
+<div class="size-10 rounded-full border border-accent-gold/30 bg-cover bg-center" data-alt="Classic portrait of a film director" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4SeJ0BQjILbQF-S3HNFCbk_GS-jQaVeIRdptqvDyUIAbPNWAzC9Bc0cyZyPBfYfSbAFq0gSS9NCRIcCdpBkaCqTjHsgKPGgvdqKS4A1FSPjgBr-jDcKhE0Q-gGXADruuIjBSL5B_JdnXIEaLgAaCHqJgjsZptJLEKXcnZs7nproT0mAtRIl4loJMZoetYAFqWFfJsph82EnCDZ-zQBHQKLgIbuj7FODBFbIGU0Qh6n-qmhjdXRmBZfvi5ehjczgSCAkENOI-yxV5c");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 pt-18">
+<!-- Hero Section -->
+<section class="relative h-[90vh] flex items-center justify-center overflow-hidden vignette">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background-dark/60 to-background-dark"></div>
+<img alt="Vintage cinema projector in a dark room" class="h-full w-full object-cover grayscale opacity-40" data-alt="High quality vintage cinema projector in low light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9YJSACrFmqnarU2TtD4quRhL9x6q6bkPMiJYg1gaYb51c7peHv1Fap2bld2YHveImC8iIQ0EaARMptaHCu77Yq-QLgXep4TYg5xNKIjqxq0iVJDt1Emne7Uey-gqTNr1QT24JkDZAQEJjRs6UW3CLfe4ZQ8yqA7zMPZU9b2LbgVT3Cy3Ru2OPZW6FNLR4fRVRqetVP6_b0eisTzWJRaiYhjNYk_Da1Ybc6tcCYF7_DbG95LL-h-D8DnM-PyCP_U-guAZIEgg00efs"/>
+</div>
+<div class="relative z-10 text-center px-4 max-w-4xl">
+<h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-black text-slate-100 leading-none tracking-tighter mb-6">
+            EvoluciÃ³n del <span class="text-accent-gold italic">Lenguaje</span> CinematogrÃ¡fico
+          </h1>
+<p class="text-slate-400 text-lg md:text-xl font-light tracking-wide max-w-2xl mx-auto mb-10 border-l-2 border-accent-gold/40 pl-6 italic">
+            Un viaje desde 1895 hasta los albores del cine moderno, redescubriendo el arte de la imagen en movimiento.
+          </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-accent-gold text-background-dark px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:scale-105 transition-transform">
+              Explorar la Historia
+            </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
+<span class="text-[10px] uppercase tracking-[0.3em] text-accent-gold">Desplazar</span>
+<div class="w-px h-12 bg-gradient-to-b from-accent-gold to-transparent"></div>
+</div>
+</section>
+<!-- Timeline Section -->
+<section class="py-24 px-6 lg:px-12 bg-background-dark relative" id="historia">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16">
+<h2 class="font-display text-4xl md:text-5xl text-slate-100 mb-4 italic">El Desurgir de la Imagen</h2>
+<p class="text-accent-gold font-bold tracking-[0.2em] uppercase text-sm">CrÃ³nica 1888 â 1895</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Timeline Item 1 -->
+<div class="group relative bg-white/5 border border-white/10 p-8 rounded-xl hover:border-accent-gold/30 transition-all">
+<div class="mb-6 overflow-hidden rounded-lg aspect-video bg-zinc-900">
+<img alt="Early film frame" class="w-full h-full object-cover grayscale opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700" data-alt="Old monochrome frame of people walking in a garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsF89bQxRnXMMvpdC88t4oCjD0PrwsKWBPfKzfqoyo2t8ePQlWhknF8MBX6J_0170afe1jQu9rHaK9f6IiPGSNF_DJQnzQzHz30i6eoKTQLtxDKJjYZhUkRn4q1TtYlWZD9IjMkLGmYXr_PTj6ITpUY_t2IAOMp7A9MgO1kOwsMQqW3DtWI3-OTckzvarAQeTSNTiup4HNKbo4Jftjd-mSncNs61tsI3dhONOMLYmCX3lvUIMnnXRrZh-v_NWMQuUU97N0m-Y_HKaP"/>
+</div>
+<div class="flex items-start justify-between mb-4">
+<h3 class="font-display text-2xl text-slate-100">Roundhay Garden Scene</h3>
+<span class="text-accent-gold font-bold font-mono px-3 py-1 bg-accent-gold/10 rounded-full text-xs italic">1888</span>
+</div>
+<p class="text-slate-400 leading-relaxed italic">
+                La pelÃ­cula mÃ¡s antigua que sobrevive, grabada por Louis Le Prince. Apenas dos segundos que cambiaron la percepciÃ³n de la realidad para siempre.
+              </p>
+</div>
+<!-- Timeline Item 2 -->
+<div class="group relative bg-white/5 border border-white/10 p-8 rounded-xl hover:border-accent-gold/30 transition-all">
+<div class="mb-6 overflow-hidden rounded-lg aspect-video bg-zinc-900">
+<img alt="Blacksmith workshop" class="w-full h-full object-cover grayscale opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700" data-alt="Monochrome image of 19th century blacksmiths working" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5vCYys1GGsN1nR3joj7JYhEtlcgNe6Sdg2JOdDDWCsdLbiP7O92Ivs0wNsMh4VKPVUD9zfsUz90YDXlVVCq1BDxzs9qoxrTfFj12LQxaODyF_IK2foSesT8_DHqViAUaoaKrHMgT6DANPWJUVL6H8_qysJpYq69kyXJru3KjSmOsqNICt9SUt6Gr3LZOKnKoqtI-Tb7d3spSrAQ34eb3uTsjOm78FzLGcxCxfY9si8Fd2_8LQ51gIweulSSJ7na0VytomJENbp_Qy"/>
+</div>
+<div class="flex items-start justify-between mb-4">
+<h3 class="font-display text-2xl text-slate-100">Blacksmith Scene</h3>
+<span class="text-accent-gold font-bold font-mono px-3 py-1 bg-accent-gold/10 rounded-full text-xs italic">1893</span>
+</div>
+<p class="text-slate-400 leading-relaxed italic">
+                Edison Manufacturing Co. presenta el primer filme realizado para el Kinetoscopio, capturando el rÃ­tmico trabajo de los herreros.
+              </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Quote Section -->
+<section class="py-32 bg-background-light dark:bg-[#0f0f0f] border-y border-white/5 relative overflow-hidden" id="reflexiones">
+<div class="absolute top-0 left-0 w-full h-full pointer-events-none flex justify-center items-center opacity-5">
+<span class="font-display text-[40rem] text-accent-gold select-none leading-none">â</span>
+</div>
+<div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+<span class="material-symbols-outlined text-accent-gold text-6xl mb-8">format_quote</span>
+<h2 class="font-display text-3xl md:text-5xl lg:text-6xl text-slate-100 font-bold leading-tight mb-12">
+            "La cÃ¡mara no es solo un aparato, es el <span class="italic text-accent-gold">ojo</span> que captura la esencia del tiempo y la traduce en luz."
+          </h2>
+<div class="w-16 h-1 bg-accent-gold mx-auto mb-6"></div>
+<p class="uppercase tracking-[0.4em] text-accent-gold font-bold text-xs">ReflexiÃ³n sobre la mirada primitiva</p>
+</div>
+</section>
+<!-- Content Section -->
+<section class="py-24 px-6 lg:px-12 bg-background-dark">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div>
+<span class="text-accent-gold font-bold uppercase tracking-widest text-xs mb-4 block">CapÃ­tulo II</span>
+<h2 class="font-display text-4xl md:text-5xl text-slate-100 mb-8 leading-tight italic">La EvoluciÃ³n del <br/>Espacio y el Tiempo</h2>
+<div class="space-y-6 text-slate-400 text-lg leading-relaxed font-light">
+<p>
+                En los albores, el cine era puramente contemplativo. Una sola toma, una cÃ¡mara fija. El espectador era un testigo inmÃ³vil ante la "llegada del tren".
+              </p>
+<p>
+                Con el paso de los aÃ±os, pioneros como MÃ©liÃ¨s y Porter descubrieron que la realidad podÃ­a fragmentarse. El montaje naciÃ³ no solo como una tÃ©cnica, sino como un nuevo lenguaje capaz de articular sueÃ±os y cronologÃ­as complejas.
+              </p>
+<div class="pt-6">
+<button class="flex items-center gap-4 text-accent-gold font-bold uppercase tracking-widest text-sm group">
+                  Explorar Archivos 
+                  <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+<img alt="Classic cinema theater interior" class="w-full h-full object-cover grayscale" data-alt="Atmospheric interior of a vintage grand cinema theater" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJyKgrksNDcs2Tcd-hzYoJmNss1IZO9A_UWa15hKYlfI91QsqCgpS-6qABdxK6H1XRDnd92P2lm1DBF8kQSkaGTqMf8-QJJdH0i6oXjZbm6E1Q3sCu08EpqeQYiHmgtdK5AGLWrRboUcTL7gIFWyk-fagK55aj62g5JrSp0jvitp28OnxTy0gbMCiYFnKV1MpZKOF_HvOkeFQDsYnxGXk_LQPwwWZax1EiUelOAXwgEjZtY_v_LASf_jixAFfm-2SweoklaaDd28ov"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 border-accent-gold/20 border-l border-b -z-10 hidden md:block"></div>
+<div class="absolute -top-6 -right-6 p-6 bg-accent-gold text-background-dark font-display text-xl italic font-bold max-w-[200px] shadow-xl">
+              "El montaje es el corazÃ³n del cine."
+            </div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-dark border-t border-white/10 pt-24 pb-12 px-6">
+<div class="max-w-7xl mx-auto text-center">
+<h2 class="font-display text-7xl md:text-9xl text-slate-100/10 font-black uppercase tracking-[0.2em] mb-20 select-none">The End</h2>
+<div class="flex flex-col md:flex-row justify-between items-center gap-10 border-t border-white/5 pt-12">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-gold">movie_filter</span>
+<span class="font-display font-bold text-slate-100 uppercase tracking-widest">Cine Evolution</span>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-accent-gold transition-colors uppercase text-[10px] tracking-widest font-bold" href="#">Privacidad</a>
+<a class="text-slate-500 hover:text-accent-gold transition-colors uppercase text-[10px] tracking-widest font-bold" href="#">CrÃ©ditos</a>
+<a class="text-slate-500 hover:text-accent-gold transition-colors uppercase text-[10px] tracking-widest font-bold" href="#">Archivo</a>
+</div>
+<div class="flex gap-6">
+<a class="size-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:border-accent-gold hover:text-accent-gold transition-all" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+<a class="size-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:border-accent-gold hover:text-accent-gold transition-all" href="#">
+<span class="material-symbols-outlined text-xl">camera</span>
+</a>
+</div>
+</div>
+<p class="mt-12 text-slate-600 text-[10px] uppercase tracking-[0.5em] font-light">
+          Â© MMXXIV Cine Evolution Project â Preservando la Memoria de la Luz
+        </p>
+</div>
+</footer>
+</div>
+</body></html>
